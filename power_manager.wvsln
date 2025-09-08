@@ -1,0 +1,7 @@
+D:\projects\github\PowerManagerN3-code\power_manager.wvsln:
+-arm:${eclipse_home}\toolchain\arm-none-eabi-gcc\bin
+-build:${eclipse_home}\toolchain\Build Tools\bin
+-openocd name:openocd.exe
+-openocd path:${eclipse_home}\toolchain\OpenOCD\bin
+-rv:${eclipse_home}\toolchain\RISC-V Embedded GCC\bin
+D:\projects\github\PowerManagerN3-code\CH32V003F4P6
